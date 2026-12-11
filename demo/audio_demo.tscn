@@ -1,0 +1,171 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Theme" path="res://demo/shared/demo_theme.tres" id="1_1oh6o"]
+[ext_resource type="Script" path="res://demo/audio_demo.gd" id="2_nm20u"]
+
+[node name="AudioDemo" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_1oh6o")
+script = ExtResource("2_nm20u")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0705882, 0.101961, 0.184314, 1)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="Columns" type="HBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Sounds" type="VBoxContainer" parent="Margin/Columns"]
+custom_minimum_size = Vector2(520, 0)
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Margin/Columns/Sounds"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.909804, 0.92549, 0.972549, 1)
+text = "AudioPool"
+
+[node name="Intro" type="Label" parent="Margin/Columns/Sounds"]
+custom_minimum_size = Vector2(240, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+text = "Pooled voices, pitch variance, priority stealing, retrigger guard and a limiter on the SFX bus."
+autowrap_mode = 3
+
+[node name="Buttons" type="HFlowContainer" parent="Margin/Columns/Sounds"]
+layout_mode = 2
+
+[node name="ClickButton" type="Button" parent="Margin/Columns/Sounds/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Click"
+
+[node name="CoinButton" type="Button" parent="Margin/Columns/Sounds/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Coin"
+
+[node name="HitButton" type="Button" parent="Margin/Columns/Sounds/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Hit"
+
+[node name="JumpButton" type="Button" parent="Margin/Columns/Sounds/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Jump"
+
+[node name="PowerupButton" type="Button" parent="Margin/Columns/Sounds/Buttons"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Powerup"
+
+[node name="Actions" type="HBoxContainer" parent="Margin/Columns/Sounds"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="RapidButton" type="Button" parent="Margin/Columns/Sounds/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Spam 30 coins"
+
+[node name="StopButton" type="Button" parent="Margin/Columns/Sounds/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Stop all"
+
+[node name="ResultLabel" type="Label" parent="Margin/Columns/Sounds"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+autowrap_mode = 3
+
+[node name="VoiceLabel" type="Label" parent="Margin/Columns/Sounds"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+text = "Active voices: 0 / 16"
+
+[node name="VoiceMeter" type="ProgressBar" parent="Margin/Columns/Sounds"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+max_value = 16.0
+show_percentage = false
+
+[node name="Mixer" type="VBoxContainer" parent="Margin/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Margin/Columns/Mixer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.909804, 0.92549, 0.972549, 1)
+text = "Bus volumes (saved)"
+
+[node name="MasterLabel" type="Label" parent="Margin/Columns/Mixer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+text = "Master"
+
+[node name="MasterSlider" type="HSlider" parent="Margin/Columns/Mixer"]
+unique_name_in_owner = true
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="MusicLabel" type="Label" parent="Margin/Columns/Mixer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+text = "Music"
+
+[node name="MusicSlider" type="HSlider" parent="Margin/Columns/Mixer"]
+unique_name_in_owner = true
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="SFXLabel" type="Label" parent="Margin/Columns/Mixer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+text = "SFX"
+
+[node name="SfxSlider" type="HSlider" parent="Margin/Columns/Mixer"]
+unique_name_in_owner = true
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 1.0

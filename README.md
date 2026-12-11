@@ -1,0 +1,36 @@
+# AudioPool for Godot 4
+
+Pooled sound playback in pure GDScript: priority-based voice stealing, per-sound caps, pitch variance,
+a retrigger guard, a limiter on the SFX bus, and Music/SFX volumes saved between launches.
+
+Tested on Godot 4.3, 4.7.2 and 4.8 (standard build, Windows). Web, mobile and C# projects have not been tested.
+
+## Try it
+
+Open `project.godot` and press F5.
+
+## Add it to your game
+
+Copy `addons/kelvarion_core/` into your project, then enable **Kelvarion AudioPool** under
+Project Settings > Plugins.
+
+```gdscript
+AudioPool.play(stream, volume_db, pitch, pitch_variance, priority)
+AudioPool.play_at(stream, global_position)
+AudioPool.set_bus_volume(&"Music", 0.6)  # 0..1, remembered
+AudioPool.set_bus_muted(&"SFX", true)
+AudioPool.stop_all()
+```
+
+## How it was made
+
+Written with AI assistance and checked by automated tests. The demo sounds are generated from code.
+
+## License
+
+[MIT](LICENSE).
+
+## More
+
+- This sample on itch.io: <https://kelvarion.itch.io/godot-audiopool>
+- Godot 4 Core Systems (separate paid kit, not in this repository): <https://kelvarionworks.com/assets/#godot-core-systems>
