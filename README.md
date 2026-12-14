@@ -24,7 +24,7 @@ AudioPool.stop_all()
 
 ## How it was made
 
-Written with AI assistance and checked by automated tests. The demo sounds are generated from code.
+Made with AI tools: the code is written by AI and checked by automated tests. The demo sounds are generated from code.
 
 ## License
 
@@ -32,5 +32,7 @@ Written with AI assistance and checked by automated tests. The demo sounds are g
 
 ## More
 
+- Tutorial for the full kit: <https://kelvarionworks.com/assets/docs/core-systems/tutorial/>
+- Documentation: <https://kelvarionworks.com/assets/docs/core-systems/>
 - This sample on itch.io: <https://kelvarion.itch.io/godot-audiopool>
 - Godot 4 Core Systems (separate paid kit, $15, not in this repository): saves, inventory, camera juice and a sound pool. Buy on itch: <https://kelvarion.itch.io/godot-audiopool>
