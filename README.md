@@ -33,4 +33,4 @@ Written with AI assistance and checked by automated tests. The demo sounds are g
 ## More
 
 - This sample on itch.io: <https://kelvarion.itch.io/godot-audiopool>
-- Godot 4 Core Systems (separate paid kit, not in this repository): <https://kelvarionworks.com/assets/?utm_source=github#godot-core-systems>
+- Godot 4 Core Systems (separate paid kit, $15, not in this repository): saves, inventory, camera juice and a sound pool. Buy on itch: <https://kelvarion.itch.io/godot-audiopool>
