@@ -35,4 +35,4 @@ Made with AI tools: the code is written by AI and checked by automated tests. Th
 - Tutorial for the full kit: <https://kelvarionworks.com/assets/docs/core-systems/tutorial/>
 - Documentation: <https://kelvarionworks.com/assets/docs/core-systems/>
 - This sample on itch.io: <https://kelvarion.itch.io/godot-audiopool>
-- Godot 4 Core Systems (separate paid kit, $15, not in this repository): saves, inventory, camera juice and a sound pool. Buy on itch: <https://kelvarion.itch.io/godot-audiopool>
+- Godot 4 Core Systems (separate paid kit, not in this repository; the current price is on its itch page): saves, inventory, camera juice and a sound pool. Buy on itch: <https://kelvarion.itch.io/godot-audiopool>
