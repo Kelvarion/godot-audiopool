@@ -19,6 +19,7 @@ func _ready() -> void:
 	_bind_slider(%MusicSlider, &"Music")
 	_bind_slider(%SfxSlider, &"SFX")
 	%VoiceMeter.max_value = AudioPool.voice_count
+	_add_full_kit_note()
 
 
 func _bind_slider(slider: HSlider, bus: StringName) -> void:
@@ -39,3 +40,13 @@ func _rapid_fire() -> void:
 func _process(_delta: float) -> void:
 	%VoiceMeter.value = AudioPool.active_voices()
 	%VoiceLabel.text = "Active voices: %d / %d" % [AudioPool.active_voices(), AudioPool.voice_count]
+
+
+func _add_full_kit_note() -> void:
+	var note := Label.new()
+	note.text = "The full kit adds SaveManager, GridInventory and JuiceManager, plus the tests."
+	note.add_theme_font_size_override("font_size", 14)
+	note.modulate = Color("8c9bc2")
+	add_child(note)
+	note.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT)
+	note.position += Vector2(24, -16)
