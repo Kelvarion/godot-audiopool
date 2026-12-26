@@ -2,7 +2,7 @@
 
 For coding assistants. Everything below is taken from the kit's own source files in `addons/kelvarion_core/`. If this file and the source disagree, the source is right.
 
-Tested on: Godot 4.3 (standard build, Windows). Not tested: .NET, web, mobile, Godot 3.
+Tested on: Godot 4.3, 4.7.2 and 4.8 (standard build, Windows). Not tested: .NET, web, mobile, Godot 3.
 Plain GDScript: no dependencies. Enable the plugin once (Project Settings > Plugins) so the autoloads are registered.
 
 ## Rules that cause most mistakes

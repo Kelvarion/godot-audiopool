@@ -20,7 +20,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-color = Color(0.0705882, 0.101961, 0.184314, 1)
+color = Color(0.960784, 0.92549, 0.85098, 1)
 
 [node name="Margin" type="MarginContainer" parent="."]
 layout_mode = 0
@@ -45,14 +45,14 @@ theme_override_constants/separation = 10
 [node name="Title" type="Label" parent="Margin/Columns/Sounds"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 28
-theme_override_colors/font_color = Color(0.909804, 0.92549, 0.972549, 1)
+theme_override_colors/font_color = Color(0.137255, 0.196078, 0.278431, 1)
 text = "AudioPool"
 
 [node name="Intro" type="Label" parent="Margin/Columns/Sounds"]
 custom_minimum_size = Vector2(240, 0)
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
-theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.372549, 0.392157, 0.439216, 1)
 text = "Pooled voices, pitch variance, priority stealing, retrigger guard and a limiter on the SFX bus."
 autowrap_mode = 3
 
@@ -102,15 +102,15 @@ text = "Stop all"
 unique_name_in_owner = true
 custom_minimum_size = Vector2(240, 0)
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
-theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.372549, 0.392157, 0.439216, 1)
 autowrap_mode = 3
 
 [node name="VoiceLabel" type="Label" parent="Margin/Columns/Sounds"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
-theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.372549, 0.392157, 0.439216, 1)
 text = "Active voices: 0 / 16"
 
 [node name="VoiceMeter" type="ProgressBar" parent="Margin/Columns/Sounds"]
@@ -128,13 +128,13 @@ theme_override_constants/separation = 10
 [node name="Title" type="Label" parent="Margin/Columns/Mixer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 28
-theme_override_colors/font_color = Color(0.909804, 0.92549, 0.972549, 1)
+theme_override_colors/font_color = Color(0.137255, 0.196078, 0.278431, 1)
 text = "Bus volumes (saved)"
 
 [node name="MasterLabel" type="Label" parent="Margin/Columns/Mixer"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
-theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.372549, 0.392157, 0.439216, 1)
 text = "Master"
 
 [node name="MasterSlider" type="HSlider" parent="Margin/Columns/Mixer"]
@@ -146,8 +146,8 @@ value = 1.0
 
 [node name="MusicLabel" type="Label" parent="Margin/Columns/Mixer"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
-theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.372549, 0.392157, 0.439216, 1)
 text = "Music"
 
 [node name="MusicSlider" type="HSlider" parent="Margin/Columns/Mixer"]
@@ -159,8 +159,8 @@ value = 1.0
 
 [node name="SFXLabel" type="Label" parent="Margin/Columns/Mixer"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
-theme_override_colors/font_color = Color(0.623529, 0.690196, 0.827451, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.372549, 0.392157, 0.439216, 1)
 text = "SFX"
 
 [node name="SfxSlider" type="HSlider" parent="Margin/Columns/Mixer"]

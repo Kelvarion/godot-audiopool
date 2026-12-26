@@ -22,9 +22,9 @@ AudioPool.set_bus_muted(&"SFX", true)
 AudioPool.stop_all()
 ```
 
-## How it was made
+## Tests and sounds
 
-Made with AI tools: the code is written by AI and checked by automated tests. The demo sounds are generated from code.
+Checked by automated tests. The demo sounds are generated from code.
 
 ## License
 
