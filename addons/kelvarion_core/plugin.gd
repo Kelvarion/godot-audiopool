@@ -10,6 +10,16 @@ const AUTOLOADS := {
 
 
 func _enable_plugin() -> void:
+	_add_missing_autoloads()
+
+
+# Also on every editor start: a system copied in while the plugin was already on (the full kit over the
+# free Lite, or one folder added later) gets its autoload when the project is next opened.
+func _enter_tree() -> void:
+	_add_missing_autoloads()
+
+
+func _add_missing_autoloads() -> void:
 	for autoload_name in AUTOLOADS:
 		var path := _path_of(autoload_name)
 		if FileAccess.file_exists(path) and not ProjectSettings.has_setting("autoload/" + autoload_name):
