@@ -3,6 +3,11 @@
 Pooled sound playback in pure GDScript: priority-based voice stealing, per-sound caps, pitch variance,
 a retrigger guard, a limiter on the SFX bus, and Music/SFX volumes saved between launches.
 
+![The AudioPool demo scene](preview.png)
+
+[Free download and full kit on itch.io](https://kelvarion.itch.io/godot-audiopool) | [Tutorial for the full kit](https://kelvarionworks.com/assets/docs/core-systems/tutorial/?utm_source=github)
+The picture is the free demo in this repository.
+
 If this saved you an hour, a quick star rating or 1-line comment on our itch.io page helps a tiny indie studio show up in search.
 [Rate or comment on itch.io](https://kelvarion.itch.io/godot-audiopool)
 
